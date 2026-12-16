@@ -6,8 +6,8 @@ Analysis code, label files and processed results for the paper
 The study asks Gemini and Claude to label 672 food-additive E-numbers as halal, mushbooh or haram without being shown a reference, then measures agreement with two references that disagree with each other: a public vendor table and the MUIS Food Additive Listing (2016). It reports agreement (accuracy, Cohen's kappa, paired bootstrap, McNemar) and splits the errors by the zone where the two references agree (191 additives) or differ (66 additives). The table is a vendor tool, not a fatwa; no halal-expert validation was done.
 
 ## Contents
-- `code/` analysis scripts, in the order they were written (`analyze_v2.py`, `analysis_extra_v3.py`, `analysis_v4.py`, `analysis_v5.py`, `analysis_v6.py`, `zones_v9.py`). The label strings of the label sets are embedded in the scripts; the same strings are in `data/`.
-- `data/` model label files (`labels_gemini_v2/set1-3.txt`, `labels_claude_haiku_5_5.txt`, `labels_rerun_*.txt`; format `E-code:L|M|R` = halal / mushbooh / haram) and `muis_parsed.csv` (MUIS code, flag 1 = marked doubtful in our extraction).
+- `code/` analysis scripts, in the order they were written (`label_claude_sonnet.py` is the labelling script for the Sonnet runs, with its prompt wordings; it needs an `ANTHROPIC_API_KEY` in the environment and is not needed to reproduce the analysis; `analyze_v2.py`, `analysis_extra_v3.py`, `analysis_v4.py`, `analysis_v5.py`, `analysis_v6.py`, `zones_v9.py`). The label strings of the label sets are embedded in the scripts; the same strings are in `data/`.
+- `data/` model label files (`labels_gemini_v2/set1-3.txt`, `labels_claude_haiku_5_5.txt`, `labels_claude_sonnet_5_5.txt`, `labels_rerun_*.txt`; format `E-code:L|M|R` = halal / mushbooh / haram) and `muis_parsed.csv` (MUIS code, flag 1 = marked doubtful in our extraction).
 - `results/` printed outputs and JSON of each analysis step.
 
 ## Raw data (fetched, not redistributed)
