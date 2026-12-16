@@ -8,7 +8,7 @@ The study asks Gemini and Claude to label 672 food-additive E-numbers as halal, 
 ## Contents
 - `code/` analysis scripts, in the order they were written (`label_claude_sonnet.py` is the labelling script for the Sonnet runs, with its prompt wordings; it needs an `ANTHROPIC_API_KEY` in the environment and is not needed to reproduce the analysis; `analyze_v2.py`, `analysis_extra_v3.py`, `analysis_v4.py`, `analysis_v5.py`, `analysis_v6.py`, `zones_v9.py`). The label strings of the label sets are embedded in the scripts; the same strings are in `data/`.
 - `data/` model label files (`labels_gemini_v2/set1-3.txt`, `labels_claude_haiku_5_5.txt`, `labels_claude_sonnet_5_5.txt`, `labels_rerun_*.txt`; format `E-code:L|M|R` = halal / mushbooh / haram) and `muis_parsed.csv` (MUIS code, flag 1 = marked doubtful in our extraction).
-- `results/` printed outputs and JSON of each analysis step.
+- `results/` printed outputs and JSON of each analysis step (`sonnet_halal_results.txt` = usage and results of the Claude Sonnet runs).
 
 ## Raw data (fetched, not redistributed)
 - Vendor table: Hugging Face `halallens-no/e-number-halal-status`, revision `a8b7f36b87cb098063880e06c382fdd2afc352f5`, licence CC BY 4.0. The scripts download it from that revision.
