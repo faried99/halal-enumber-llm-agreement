@@ -1,0 +1,101 @@
+{
+ "A1": {
+  "E_table": 21.0,
+  "E_council": 51.0,
+  "X_from_table": 3.0,
+  "X_from_council": 3.0,
+  "X_mean": 3.0,
+  "err_rate_agree_zone": 0.0158,
+  "share_of_disagree_zone_wrong_vs_table": 0.273
+ },
+ "A2": {
+  "E_table": 23.0,
+  "E_council": 53.0,
+  "X_from_table": 5.0,
+  "X_from_council": 5.0,
+  "X_mean": 5.0,
+  "err_rate_agree_zone": 0.0261,
+  "share_of_disagree_zone_wrong_vs_table": 0.273
+ },
+ "A3": {
+  "E_table": 28.1,
+  "E_council": 48.0,
+  "X_from_table": 5.1,
+  "X_from_council": 5.0,
+  "X_mean": 5.0,
+  "err_rate_agree_zone": 0.0262,
+  "share_of_disagree_zone_wrong_vs_table": 0.348
+ },
+ "G1": {
+  "E_table": 24.0,
+  "E_council": 48.0,
+  "X_from_table": 3.0,
+  "X_from_council": 3.0,
+  "X_mean": 3.0,
+  "err_rate_agree_zone": 0.0156,
+  "share_of_disagree_zone_wrong_vs_table": 0.318
+ },
+ "G2": {
+  "E_table": 21.0,
+  "E_council": 55.0,
+  "X_from_table": 5.0,
+  "X_from_council": 5.0,
+  "X_mean": 5.0,
+  "err_rate_agree_zone": 0.0263,
+  "share_of_disagree_zone_wrong_vs_table": 0.242
+ },
+ "G3": {
+  "E_table": 27.1,
+  "E_council": 49.0,
+  "X_from_table": 5.1,
+  "X_from_council": 5.0,
+  "X_mean": 5.0,
+  "err_rate_agree_zone": 0.0264,
+  "share_of_disagree_zone_wrong_vs_table": 0.333
+ },
+ "I1": {
+  "E_table": 26.0,
+  "E_council": 52.0,
+  "X_from_table": 6.0,
+  "X_from_council": 6.0,
+  "X_mean": 6.0,
+  "err_rate_agree_zone": 0.0315,
+  "share_of_disagree_zone_wrong_vs_table": 0.303
+ },
+ "I2": {
+  "E_table": 24.0,
+  "E_council": 50.0,
+  "X_from_table": 4.0,
+  "X_from_council": 4.0,
+  "X_mean": 4.0,
+  "err_rate_agree_zone": 0.021,
+  "share_of_disagree_zone_wrong_vs_table": 0.303
+ },
+ "CODE": {
+  "E_table": 22.0,
+  "E_council": 50.0,
+  "X_from_table": 3.0,
+  "X_from_council": 3.0,
+  "X_mean": 3.0,
+  "err_rate_agree_zone": 0.0159,
+  "share_of_disagree_zone_wrong_vs_table": 0.288
+ },
+ "CL1": {
+  "E_table": 22.0,
+  "E_council": 56.0,
+  "X_from_table": 6.0,
+  "X_from_council": 6.0,
+  "X_mean": 6.0,
+  "err_rate_agree_zone": 0.0315,
+  "share_of_disagree_zone_wrong_vs_table": 0.242
+ },
+ "CL3": {
+  "E_table": 26.0,
+  "E_council": 60.0,
+  "X_from_table": 10.0,
+  "X_from_council": 10.0,
+  "X_mean": 10.0,
+  "err_rate_agree_zone": 0.0524,
+  "share_of_disagree_zone_wrong_vs_table": 0.242
+ }
+}

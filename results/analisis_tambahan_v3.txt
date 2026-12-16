@@ -1,0 +1,25 @@
+repro_max_abs_diff 0
+columns ['e_code', 'common_name', 'function', 'halal_status', 'source_dependent', 'concern_tag', 'summary', 'source_url', 'last_reviewed']
+baseline {"name": "constant_halal", "acc": 0.8110119047619048, "kappa": 0.0, "mush_recall": 0.0, "mush_precision": 0.0}
+baseline {"name": "loo_function", "acc": 0.8110119047619048, "kappa": 0.0, "mush_recall": 0.0, "mush_precision": 0.0}
+baseline {"name": "loo_ecode_block", "acc": 0.8095238095238095, "kappa": -0.0029499900889666045, "mush_recall": 0.0, "mush_precision": 0.0}
+baseline {"name": "loo_concern_tag", "acc": 0.9985119047619048, "kappa": 0.9951500104650072, "mush_recall": 1.0, "mush_precision": 0.9921259842519685}
+llm {"template": 1, "acc": 0.7842261904761905, "kappa": 0.4498179046328449, "mush_recall": 0.7936507936507936, "mush_precision": 0.45662100456621}
+llm {"template": 2, "acc": 0.7738095238095238, "kappa": 0.4281235303339082, "mush_recall": 0.7698412698412699, "mush_precision": 0.4409090909090909}
+llm {"template": 3, "acc": 0.7544642857142857, "kappa": 0.39064869974280636, "mush_recall": 0.753968253968254, "mush_precision": 0.4166666666666667}
+tdiff {"pair": [1, 2], "acc_diff": 0.010400297619047618, "acc_ci": [-0.0029761904761904656, 0.023809523809523836], "kappa_diff": 0.021705418913802472, "kappa_ci": [-0.007722950286637664, 0.051394738454728195], "only_a_correct": 14, "only_b_correct": 7, "mcnemar_exact_p": 0.18924713134765625}
+tdiff {"pair": [1, 3], "acc_diff": 0.02989285714285714, "acc_ci": [0.017857142857142794, 0.044642857142857095], "kappa_diff": 0.059261075778295744, "kappa_ci": [0.03345725435027663, 0.08926667662264426], "only_a_correct": 20, "only_b_correct": 0, "mcnemar_exact_p": 1.9073486328125e-06}
+tdiff {"pair": [2, 3], "acc_diff": 0.019492559523809523, "acc_ci": [0.005952380952380931, 0.034226190476190466], "kappa_diff": 0.037555656864493275, "kappa_ci": [0.01007057893843577, 0.06842058053646921], "only_a_correct": 18, "only_b_correct": 5, "mcnemar_exact_p": 0.010622024536132812}
+vs_constant {"template": 1, "acc_diff": -0.02656026785714286, "ci": [-0.06994047619047616, 0.014880952380952328]}
+mush_ci {"template": 1, "recall_ci": [0.72, 0.8620689655172413], "precision_ci": [0.39090909090909093, 0.5215311004784688]}
+vs_constant {"template": 2, "acc_diff": -0.03696056547619048, "ci": [-0.0803571428571428, 0.005952380952380931]}
+mush_ci {"template": 2, "recall_ci": [0.6976744186046512, 0.8432835820895522], "precision_ci": [0.375, 0.5066079295154186]}
+vs_constant {"template": 3, "acc_diff": -0.056453125, "ci": [-0.09970238095238093, -0.013392857142857095]}
+mush_ci {"template": 3, "recall_ci": [0.6796875, 0.8292682926829268], "precision_ci": [0.351931330472103, 0.48068669527896996]}
+consistency {"point": 0.9508928571428571, "ci": [0.9345238095238095, 0.9657738095238095]}
+mush_answers {"template": 1, "n": 219, "halal_in_table": 118, "mushbooh_in_table": 100, "haram_in_table": 1}
+mush_answers {"template": 2, "n": 220, "halal_in_table": 123, "mushbooh_in_table": 97, "haram_in_table": 0}
+mush_answers {"template": 3, "n": 228, "halal_in_table": 132, "mushbooh_in_table": 95, "haram_in_table": 1}
+names {"group": "name_present", "n": 568, "acc_t1": 0.8169014084507042, "acc_t2": 0.8116197183098591, "acc_t3": 0.7922535211267606, "mushbooh_share": 0.16901408450704225}
+names {"group": "name_absent", "n": 104, "acc_t1": 0.6057692307692307, "acc_t2": 0.5673076923076923, "acc_t3": 0.5480769230769231, "mushbooh_share": 0.28846153846153844}
+rows_n 672 licence_check_skipped
